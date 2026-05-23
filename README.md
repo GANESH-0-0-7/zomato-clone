@@ -1,6 +1,6 @@
-# Zomato Clone
+# MealRush
 
-A full-stack Zomato-style food discovery and ordering app built with React, Vite, Bootstrap, Node.js, Express, MongoDB, Mongoose, JWT, bcrypt, Axios, Context API, Multer, and dotenv.
+A full-stack food discovery and ordering app built with React, Vite, Bootstrap, Node.js, Express, MongoDB, Mongoose, JWT, bcrypt, Axios, Context API, Multer, and dotenv.
 
 ## Local URLs
 
