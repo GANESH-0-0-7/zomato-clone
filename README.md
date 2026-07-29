@@ -2,11 +2,7 @@
 
 A full-stack food discovery and ordering app built with React, Vite, Bootstrap, Node.js, Express, MongoDB, Mongoose, JWT, bcrypt, Axios, Context API, Multer, and dotenv.
 
-## Local URLs
 
-- Frontend: http://localhost:5173
-- Backend API: http://localhost:5000/api
-- Health check: http://localhost:5000/api/health
 
 ## Setup
 
